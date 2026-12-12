@@ -1,0 +1,16 @@
+/* Destaque de evento: Expotrin 2027, card inteiro com texto abaixo. */
+.expotrin-feature{background:#1d0f06;border-bottom:1px solid #3a2410;color:#f7ead2}
+.expotrin-wrap{max-width:760px;margin:0 auto}
+.expotrin-poster{margin:0}
+.expotrin-poster>a{display:block;border:1px solid #c07a2e;border-radius:4px;overflow:hidden;background:#1d0f06}
+.expotrin-poster img{display:block;width:100%;height:auto}
+.expotrin-poster figcaption{margin-top:12px;font-size:11px;line-height:1.6;color:#cbb28a}
+.expotrin-copy{margin-top:28px}
+.expotrin-copy .eyebrow{color:#e8b45a}
+.expotrin-copy h2{font-size:clamp(32px,3.7vw,48px);margin:14px 0 20px;color:#fff7e8}
+.expotrin-copy .expotrin-dates{font-size:clamp(20px,2.2vw,27px);font-weight:700;color:#fff7e8;line-height:1.45;margin-bottom:20px}
+.expotrin-dates span{display:block;font-size:13px;font-weight:500;letter-spacing:.06em;margin-top:6px;color:#cbb28a}
+.expotrin-copy>p:not(.eyebrow){margin-bottom:18px;line-height:1.8}
+.expotrin-copy .expotrin-source{font-size:12px;margin-bottom:0}
+.expotrin-source a{color:#e8b45a;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.expotrin-feature{padding:42px 0}.expotrin-copy h2{font-size:34px}}
