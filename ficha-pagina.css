@@ -1,0 +1,3 @@
+/* Páginas individuais e pilares (fase 2): leve, no padrão do Portal. */
+.ficha-foto{max-width:420px;width:100%;height:auto;border-radius:16px}
+.ficha-acoes{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}

@@ -1,629 +1,845 @@
 {
-  "atualizado_em": "12/09/2026",
-  "hoteis": 21,
-  "pousadas": 50,
-  "estabelecimentos": [
-    {
-      "nome": "Hotel Alines",
-      "tipo": "Hotel",
-      "bairro": "Santuário",
-      "endereco": "Rua 1, 433 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 99143-8586",
-      "telefone_alternativo": "+55 (62) 3506-4003",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Hotel Basílica 1",
-      "tipo": "Hotel",
-      "bairro": "Centro",
-      "endereco": "Esquina Rua Dr. Irany Ferreira / Rua Rocha Lima - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3506-1570"
-    },
-    {
-      "nome": "Hotel Basílica 3",
-      "tipo": "Hotel",
-      "bairro": "Santuário",
-      "endereco": "Rua Oito, Qd. 06, Lt. 1A, nº 271 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 98521-0587",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Hotel Bom Jesus",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "telefone": "+55 (62) 3506-1876",
-      "email": "hotelbjesus@hotmail.com",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Hotel Coração de Jesus",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua da Saudade, 48, Qd. D, Lt. 06 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 3110-3606"
-    },
-    {
-      "nome": "Hotel e Pousada Rosa de Sarom",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Rocha Lima, 221 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3110-2876"
-    },
-    {
-      "nome": "Hotel Impérios",
-      "tipo": "Hotel",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 102, Qd. 65, Lt. 14 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 99813-7078",
-      "whatsapp": "+55 (62) 99813-7078",
-      "telefone_alternativo": "+55 (62) 3506-1083",
-      "site": "https://hotelimperios.com.br/"
-    },
-    {
-      "nome": "Hotel Liguori",
-      "tipo": "Hotel",
-      "bairro": "Vila João Braz",
-      "endereco": "Av. Raimundo de Aquino, 1000 - Vila João Braz, Trindade - GO, 75388-412",
-      "telefone": "+55 (62) 3506-9898",
-      "site": "https://www.liguorihotel.com.br/"
-    },
-    {
-      "nome": "Hotel Marina Torrano III",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Dr. Irani Ferreira, 702 - Vila Santo Onofre, Trindade - GO, 75388-872",
-      "telefone": "+55 (62) 3505-6527",
-      "telefone_alternativo": "+55 (62) 98413-0032",
-      "email": "contato@pousadamarinatorrano.com.br",
-      "site": "https://www.pousadamarinatorrano.com.br/",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Hotel Matriz",
-      "tipo": "Hotel",
-      "bairro": "Centro",
-      "endereco": "Rua Bacharel Valdir José das Neves, 70 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3505-0987"
-    },
-    {
-      "nome": "Hotel Modelo",
-      "tipo": "Hotel",
-      "bairro": "Centro",
-      "telefone": "+55 (62) 3505-4594",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Hotel Monsenhor",
-      "tipo": "Hotel",
-      "bairro": "Santuário",
-      "endereco": "Av. E, nº 69 - Bairro Santuário, Trindade - GO, 75388-590",
-      "telefone": "+55 (62) 99671-3023",
-      "site": "https://hotelmonsenhortrindade.com.br/",
-      "observacao": "O site próprio apresentou indisponibilidade nesta revisão. Confirme os dados pelo contato do estabelecimento."
-    },
-    {
-      "nome": "Hotel Oliveiras",
-      "tipo": "Hotel",
-      "bairro": "Santuário",
-      "endereco": "Rua 1, 151 - Bairro Santuário, Trindade - GO, 75388-563",
-      "telefone": "+55 (62) 3505-3877",
-      "whatsapp": "+55 (62) 98588-7350",
-      "site": "https://hoteloliveiras.com/"
-    },
-    {
-      "nome": "Hotel Portal da Fé",
-      "tipo": "Hotel",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. Constantino Xavier, 156, Qd. 67, Lt. 07 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 3110-1728",
-      "whatsapp": "+55 (62) 99808-9780",
-      "email": "hotelportaldafe@gmail.com",
-      "site": "https://www.hotelportaldafe.com.br/"
-    },
-    {
-      "nome": "Hotel Pousada Arcanjos",
-      "tipo": "Pousada",
-      "bairro": "Vila Pai Eterno",
-      "endereco": "Av. Raimundo de Aquino, 195 - Vila Pai Eterno, Trindade - GO",
-      "telefone": "+55 (62) 99354-3721",
-      "telefone_alternativo": "+55 (62) 3506-4579"
-    },
-    {
-      "nome": "Hotel Pousada Casa Grande",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Pereira Lima, 320 - Setor Central, Trindade - GO",
-      "telefone": "+55 (62) 99192-8158"
-    },
-    {
-      "nome": "Hotel Pousada Cláudia Torrano",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. Constantino Xavier, 50 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 3505-1969"
-    },
-    {
-      "nome": "Hotel Pousada Descanso",
-      "tipo": "Pousada",
-      "bairro": "Setor Cristina II",
-      "endereco": "Rua Lucas Carvelo Filho, Lt. 10, nº 31 - Setor Cristina II, Trindade - GO",
-      "telefone": "+55 (62) 98531-8265",
-      "whatsapp": "+55 (62) 98531-8265",
-      "email": "cleisyfernandes@gmail.com",
-      "site": "https://www.pousadadescanso.com.br/",
-      "instagram": "https://www.instagram.com/pousadadescanso",
-      "observacao": "O site próprio apresentou indisponibilidade nesta revisão. Confirme os dados pelo contato do estabelecimento."
-    },
-    {
-      "nome": "Hotel Pousada dos Anjos",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua 2, Qd. D, Lt. 09, nº 165 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 99602-0300"
-    },
-    {
-      "nome": "Hotel Pousada Grecco Borges",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua 3, nº 230/250 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 99131-0059",
-      "whatsapp": "+55 (62) 99131-0059",
-      "email": "hotelpousadagbtrindade@gmail.com"
-    },
-    {
-      "nome": "Hotel Pousada Nossa Senhora de Lourdes",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua 4, Qd. 15, Lt. 07 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 98143-2012"
-    },
-    {
-      "nome": "Hotel Pousada Recanto do Pai",
-      "tipo": "Pousada",
-      "bairro": "Vila William",
-      "endereco": "Rua Dr. Irany Ferreira, 772 - Vila William, Trindade - GO",
-      "telefone": "+55 (62) 3110-3313",
-      "email": "recantodopai.luisalberto@hotmail.com",
-      "observacao": "O endereço do site está em revisão. Confirme os dados diretamente com a hospedagem."
-    },
-    {
-      "nome": "Hotel Pousada Santo Onofre",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua 2, Qd. D, Lt. 10, nº 155 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 98607-6099"
-    },
-    {
-      "nome": "Hotel Pousada Ágape",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 121, 182 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 99958-0152",
-      "whatsapp": "+55 (62) 99958-0152",
-      "telefone_alternativo": "+55 (62) 3505-2413",
-      "site": "https://www.pousadaagape.com.br/"
-    },
-    {
-      "nome": "Hotel Recanto Goiano",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Padre Pelágio, 236, Qd. A, Lt. 21-A - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 98592-1198",
-      "whatsapp": "+55 (62) 98319-6740",
-      "email": "pousadarecantogoiano@gmail.com",
-      "site": "https://www.pousadarecantogoiano.com.br/",
-      "instagram": "https://www.instagram.com/recantogoiano.hotel"
-    },
-    {
-      "nome": "Hotel Santos Reis",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua da Saudade, 140 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 99964-8545"
-    },
-    {
-      "nome": "Hotel Santuário",
-      "tipo": "Hotel",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Dr. Irany Ferreira, 639 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 98552-9249"
-    },
-    {
-      "nome": "Hotel São Paulo Trindade",
-      "tipo": "Hotel",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. Constantino Xavier, 127, Lt. 17, Qd. 68 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 99642-8720"
-    },
-    {
-      "nome": "Hotel Turismo Trindade",
-      "tipo": "Hotel",
-      "bairro": "Centro",
-      "endereco": "Rua Boa Vista, 367 - Setor Central, Trindade - GO, 75380-000",
-      "telefone": "+55 (62) 98462-9299",
-      "whatsapp": "+55 (62) 98462-9299",
-      "email": "hotelturismotrindade@gmail.com",
-      "site": "https://hotelturismotrindade.com/",
-      "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva."
-    },
-    {
-      "nome": "Hotel Via Sacra",
-      "tipo": "Hotel",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. Constantino Xavier, 387 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 3506-3662"
-    },
-    {
-      "nome": "Pousada Ana Rosa",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 121, 20 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98118-2884",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Anacleto",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Cel. Anacleto, 288 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3110-2700"
-    },
-    {
-      "nome": "Pousada Boa Nova",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 104, nº 325, Qd. 60, Lt. 13/14 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 99430-6322",
-      "telefone_alternativo": "+55 (62) 3505-8312"
-    },
-    {
-      "nome": "Pousada Campos",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 113, 200, Qd. 57 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98426-6392"
-    },
-    {
-      "nome": "Pousada Cantinho da Vovó",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 113, 94, Lt. 24 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98491-7161",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Carneiro",
-      "tipo": "Pousada",
-      "bairro": "Jardim Salvador",
-      "endereco": "Av. Bahia, 57 - Jardim Salvador, Trindade - GO",
-      "telefone": "+55 (62) 3505-8021",
-      "telefone_alternativo": "+55 (62) 3505-6552"
-    },
-    {
-      "nome": "Pousada Central",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Bacharel Valdir José das Neves, 171 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3506-4578"
-    },
-    {
-      "nome": "Pousada Centro Oeste",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. E, Qd. 67, Lt. 6 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98556-6198"
-    },
-    {
-      "nome": "Pousada da Paz",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua 03, Qd. 05, Lt. 02 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 99110-4730"
-    },
-    {
-      "nome": "Pousada Flor dos Ipês",
-      "tipo": "Pousada",
-      "bairro": "Setor Cristina II",
-      "endereco": "Av. 9 de Dezembro, Qd. 20, Lt. 12 - Setor Cristina II, Trindade - GO",
-      "telefone": "+55 (62) 3299-2750",
-      "whatsapp": "+55 (62) 99902-7671 / +55 (62) 99933-0201",
-      "email": "fordosipes@gmail.com",
-      "site": "https://pousadaflordosipes.com.br/"
-    },
-    {
-      "nome": "Pousada Gaivota",
-      "tipo": "Pousada",
-      "bairro": "Jardim Primavera",
-      "endereco": "Rua Oito, s/n - Jardim Primavera, Trindade - GO",
-      "telefone": "+55 (62) 98517-1312"
-    },
-    {
-      "nome": "Pousada Hobby Ludy",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Padre Redentorista, 127 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3505-0763",
-      "whatsapp": "+55 (62) 98102-0994",
-      "email": "milatur23@hotmail.com",
-      "site": "https://www.pousadahobbyludy.com.br/"
-    },
-    {
-      "nome": "Pousada Jerusalém",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 104, 60 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 3506-1086"
-    },
-    {
-      "nome": "Pousada Jesus de Nazaré",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 125, Qd. 61, Lt. 03, nº 86 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 99900-0611",
-      "whatsapp": "+55 (62) 99900-0611",
-      "telefone_alternativo": "+55 (62) 3505-4798",
-      "email": "pousadajesusdenazare@gmail.com",
-      "site": "https://www.pousadajesusdenazare.com.br/",
-      "instagram": "https://www.instagram.com/pousada_jesus_de_nazare_"
-    },
-    {
-      "nome": "Pousada Marina Torrano",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "telefone": "+55 (62) 3505-6527",
-      "telefone_alternativo": "+55 (62) 98413-0032",
-      "email": "contato@pousadamarinatorrano.com.br",
-      "site": "https://www.pousadamarinatorrano.com.br/",
-      "endereco": "Rua Elisa Meireles Bittencourt, 81 - Centro, Trindade - GO",
-      "fonte_contato": "https://www.pousadamarinatorrano.com.br/"
-    },
-    {
-      "nome": "Pousada Marina Torrano II",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Padre Pelágio, 264 - Setor Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 98413-0032",
-      "whatsapp": "+55 (62) 98413-0032",
-      "telefone_alternativo": "+55 (62) 3505-6527",
-      "email": "contato@pousadamarinatorrano.com.br",
-      "site": "https://www.pousadamarinatorrano.com.br/"
-    },
-    {
-      "nome": "Pousada Medalhão",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua Oito, 269 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 98502-5732",
-      "telefone_alternativo": "+55 (62) 3506-1231"
-    },
-    {
-      "nome": "Pousada Menino Jesus",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Dom Pedro II - Centro, Trindade - GO",
-      "telefone": "+55 (62) 99277-7492",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Nascimento",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Av. Constantino Xavier, 133 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98433-8752"
-    },
-    {
-      "nome": "Pousada Nossa Senhora da Guia",
-      "tipo": "Pousada",
-      "bairro": "Setor Cristina II",
-      "endereco": "Av. Marinho de Melo Filho - Setor Cristina II, Trindade - GO",
-      "telefone": "+55 (62) 3506-3069",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Padre Pelágio",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Padre Pelágio, 260, Qd. A, Lt. 23 - Vila Santo Onofre, Trindade - GO, 75380-001",
-      "observacao": "Contato telefônico em revisão. O Portal ainda não confirmou um número seguro para este cadastro."
-    },
-    {
-      "nome": "Pousada Pai Eterno",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 113, Setor Ana Rosa / Santuário, Trindade - GO",
-      "telefone": "+55 (62) 99650-1076",
-      "telefone_alternativo": "+55 (62) 3505-0606",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Palmeira Imperial",
-      "tipo": "Pousada",
-      "bairro": "Jardim Salvador",
-      "endereco": "Av. Rondônia, 634 - Jardim Salvador, Trindade - GO",
-      "telefone": "+55 (62) 3505-2905"
-    },
-    {
-      "nome": "Pousada Paraíso",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua 1, 44, Qd. 22, Lt. 16 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 3505-2777",
-      "whatsapp": "+55 (62) 99623-7572",
-      "email": "pousadaparaiso.trindade@gmail.com",
-      "site": "https://www.pousadaparaisotrindade.com.br/"
-    },
-    {
-      "nome": "Pousada Pôr do Sol",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua 5, 113/179 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 98442-9070"
-    },
-    {
-      "nome": "Pousada Recanto do Carreiro",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Bacharel Valdir José das Neves, 290 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 98582-7366",
-      "telefone_alternativo": "+55 (62) 3505-6057"
-    },
-    {
-      "nome": "Pousada Romeiros do Pai Eterno",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua da Constituição, 243 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 99982-6377",
-      "site": "https://linktr.ee/pousadaromeiros",
-      "instagram": "https://www.instagram.com/pousadaromeiros"
-    },
-    {
-      "nome": "Pousada Santa Clara",
-      "tipo": "Pousada",
-      "bairro": "Setor Cristina II",
-      "endereco": "Rua José Teixeira - Setor Cristina II, Trindade - GO",
-      "telefone": "+55 (62) 3505-4508",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Santa Luzia",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua da Saudade, Qd. 01, Lt. 04 - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 3505-3882"
-    },
-    {
-      "nome": "Pousada Santana",
-      "tipo": "Pousada",
-      "bairro": "Centro",
-      "endereco": "Rua Dr. Irany Ferreira, 112 - Centro, Trindade - GO",
-      "telefone": "+55 (62) 3110-1773",
-      "whatsapp": "+55 (62) 3110-1773",
-      "telefone_alternativo": "+55 (62) 98451-0254",
-      "email": "contato@pousadasantana.net",
-      "site": "https://www.pousadasantana.net/",
-      "instagram": "https://www.instagram.com/pousadasantanatrindadego"
-    },
-    {
-      "nome": "Pousada Santíssima Trindade",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 99663-6890",
-      "telefone_alternativo": "+55 (62) 3505-1197",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada São Geraldo Magela",
-      "tipo": "Pousada",
-      "bairro": "Vila Santo Onofre",
-      "endereco": "Rua Dr. Irany Ferreira - Vila Santo Onofre, Trindade - GO",
-      "telefone": "+55 (62) 99962-0979",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada São José",
-      "tipo": "Pousada",
-      "bairro": "Vila Padre Renato",
-      "endereco": "Av. São Pedro, 210 - Vila Padre Renato, Trindade - GO",
-      "telefone": "+55 (62) 3505-3230"
-    },
-    {
-      "nome": "Pousada São José e Maria",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua 3, 202 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 99902-0400",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada São Miguel Arcanjo",
-      "tipo": "Pousada",
-      "bairro": "Santuário",
-      "endereco": "Rua Oito, 270 - Bairro Santuário, Trindade - GO",
-      "telefone": "+55 (62) 3505-6768",
-      "endereco_a_confirmar": true,
-      "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento."
-    },
-    {
-      "nome": "Pousada Trindade da Fé",
-      "tipo": "Pousada",
-      "bairro": "Setor Ana Rosa",
-      "endereco": "Rua 113, 142 - Setor Ana Rosa, Trindade - GO",
-      "telefone": "+55 (62) 98239-1132"
-    },
-    {
-      "nome": "Pousada Trindade Santa",
-      "tipo": "Pousada",
-      "bairro": "Jardim Salvador",
-      "endereco": "Av. Bahia, 77 - Jardim Salvador, Trindade - GO",
-      "telefone": "+55 (62) 98222-0260",
-      "whatsapp": "+55 (62) 98222-0264",
-      "email": "pousadatrindadesanta2008@gmail.com",
-      "instagram": "https://www.instagram.com/pousadatrindadesanta2008",
-      "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva."
-    },
-    {
-      "nome": "Pousada Três Poderes",
-      "tipo": "Pousada",
-      "bairro": "Setor Cristina",
-      "endereco": "Rua Tobias de Melo, 246 - Setor Cristina, Trindade - GO",
-      "telefone": "+55 (62) 99973-7859"
-    },
-    {
-      "nome": "Santorini Hotel",
-      "tipo": "Hotel",
-      "bairro": "Santuário",
-      "endereco": "Av. Cel. Gabriel Alves de Carvalho, 226 - Trindade - GO",
-      "telefone": "+55 (62) 99808-5588",
-      "telefone_alternativo": "+55 (62) 98518-1898",
-      "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva."
-    },
-    {
-      "nome": "Trindade Plaza Hotel",
-      "tipo": "Hotel",
-      "bairro": "Vila João Braz",
-      "endereco": "Av. Brasília, 293 - Vila João Braz, Trindade - GO, 75388-406",
-      "telefone": "+55 (62) 3110-0801",
-      "whatsapp": "+55 (62) 3110-0801",
-      "email": "reservas@trindadeplazahotel.com.br",
-      "site": "https://trindadeplazahotel.com.br/",
-      "instagram": "https://www.instagram.com/trindadeplazahotel",
-      "fonte_contato": "https://trindadeplazahotel.com.br/"
-    },
-    {
-      "nome": "Vila Barro Branco",
-      "tipo": "Pousada",
-      "bairro": "Zona Rural",
-      "endereco": "Rodovia GO-060, s/n - Zona Rural, Trindade - GO",
-      "telefone": "+55 (62) 99905-0030",
-      "whatsapp": "+55 (62) 99905-0030",
-      "email": "adm.vilabarrobranco@gmail.com",
-      "site": "https://www.vilabarrobranco.com.br/",
-      "fonte_contato": "https://www.vilabarrobranco.com.br/"
-    },
-    {
-      "nome": "Chalé Trindade",
-      "tipo": "Chalé",
-      "bairro": "Zona Rural",
-      "instagram": "https://www.instagram.com/chaletrindade",
-      "observacao": "Contato telefônico em revisão. O Portal ainda não confirmou um número seguro para este cadastro."
-    }
-  ],
-  "total_registros": 72,
-  "revisado_em": "27/09/2026",
-  "nota_verificacao": "Revisão documental parcial; não confirma operação atual ou funcionamento das linhas. Consulte o estabelecimento antes de reservar."
+ "atualizado_em": "12/09/2026",
+ "hoteis": 21,
+ "pousadas": 50,
+ "estabelecimentos": [
+  {
+   "nome": "Hotel Alines",
+   "tipo": "Hotel",
+   "bairro": "Santuário",
+   "endereco": "Rua 1, 433 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 99143-8586",
+   "telefone_alternativo": "+55 (62) 3506-4003",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "hotel-alines",
+   "_url": "hospedagem/hotel-alines.html",
+   "pagina": "./hospedagem/hotel-alines.html"
+  },
+  {
+   "nome": "Hotel Basílica 1",
+   "tipo": "Hotel",
+   "bairro": "Centro",
+   "endereco": "Esquina Rua Dr. Irany Ferreira / Rua Rocha Lima - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3506-1570",
+   "_slug": "hotel-basilica-1",
+   "_url": "hospedagem/hotel-basilica-1.html",
+   "pagina": "./hospedagem/hotel-basilica-1.html"
+  },
+  {
+   "nome": "Hotel Basílica 3",
+   "tipo": "Hotel",
+   "bairro": "Santuário",
+   "endereco": "Rua Oito, Qd. 06, Lt. 1A, nº 271 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 98521-0587",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "hotel-basilica-3",
+   "_url": "hospedagem/hotel-basilica-3.html",
+   "pagina": "./hospedagem/hotel-basilica-3.html"
+  },
+  {
+   "nome": "Hotel Bom Jesus",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "telefone": "+55 (62) 3506-1876",
+   "email": "hotelbjesus@hotmail.com",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "hotel-bom-jesus",
+   "_url": "hospedagem/hotel-bom-jesus.html",
+   "pagina": "./hospedagem/hotel-bom-jesus.html"
+  },
+  {
+   "nome": "Hotel Coração de Jesus",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua da Saudade, 48, Qd. D, Lt. 06 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 3110-3606",
+   "_slug": "hotel-coracao-de-jesus",
+   "_url": "hospedagem/hotel-coracao-de-jesus.html",
+   "pagina": "./hospedagem/hotel-coracao-de-jesus.html"
+  },
+  {
+   "nome": "Hotel e Pousada Rosa de Sarom",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Rocha Lima, 221 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3110-2876",
+   "_slug": "hotel-e-pousada-rosa-de-sarom",
+   "_url": "hospedagem/hotel-e-pousada-rosa-de-sarom.html",
+   "pagina": "./hospedagem/hotel-e-pousada-rosa-de-sarom.html"
+  },
+  {
+   "nome": "Hotel Impérios",
+   "tipo": "Hotel",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 102, Qd. 65, Lt. 14 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 99813-7078",
+   "whatsapp": "+55 (62) 99813-7078",
+   "telefone_alternativo": "+55 (62) 3506-1083",
+   "site": "https://hotelimperios.com.br/",
+   "_slug": "hotel-imperios",
+   "_url": "hospedagem/hotel-imperios.html",
+   "pagina": "./hospedagem/hotel-imperios.html"
+  },
+  {
+   "nome": "Hotel Liguori",
+   "tipo": "Hotel",
+   "bairro": "Vila João Braz",
+   "endereco": "Av. Raimundo de Aquino, 1000 - Vila João Braz, Trindade - GO, 75388-412",
+   "telefone": "+55 (62) 3506-9898",
+   "site": "https://www.liguorihotel.com.br/",
+   "_slug": "hotel-liguori",
+   "_url": "hospedagem/hotel-liguori.html",
+   "pagina": "./hospedagem/hotel-liguori.html"
+  },
+  {
+   "nome": "Hotel Marina Torrano III",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Dr. Irani Ferreira, 702 - Vila Santo Onofre, Trindade - GO, 75388-872",
+   "telefone": "+55 (62) 3505-6527",
+   "telefone_alternativo": "+55 (62) 98413-0032",
+   "email": "contato@pousadamarinatorrano.com.br",
+   "site": "https://www.pousadamarinatorrano.com.br/",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "hotel-marina-torrano-iii",
+   "_url": "hospedagem/hotel-marina-torrano-iii.html",
+   "pagina": "./hospedagem/hotel-marina-torrano-iii.html"
+  },
+  {
+   "nome": "Hotel Matriz",
+   "tipo": "Hotel",
+   "bairro": "Centro",
+   "endereco": "Rua Bacharel Valdir José das Neves, 70 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3505-0987",
+   "_slug": "hotel-matriz",
+   "_url": "hospedagem/hotel-matriz.html",
+   "pagina": "./hospedagem/hotel-matriz.html"
+  },
+  {
+   "nome": "Hotel Modelo",
+   "tipo": "Hotel",
+   "bairro": "Centro",
+   "telefone": "+55 (62) 3505-4594",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "hotel-modelo",
+   "_url": "hospedagem/hotel-modelo.html",
+   "pagina": "./hospedagem/hotel-modelo.html"
+  },
+  {
+   "nome": "Hotel Monsenhor",
+   "tipo": "Hotel",
+   "bairro": "Santuário",
+   "endereco": "Av. E, nº 69 - Bairro Santuário, Trindade - GO, 75388-590",
+   "telefone": "+55 (62) 99671-3023",
+   "site": "https://hotelmonsenhortrindade.com.br/",
+   "observacao": "O site próprio apresentou indisponibilidade nesta revisão. Confirme os dados pelo contato do estabelecimento.",
+   "_slug": "hotel-monsenhor",
+   "_url": "hospedagem/hotel-monsenhor.html",
+   "pagina": "./hospedagem/hotel-monsenhor.html"
+  },
+  {
+   "nome": "Hotel Oliveiras",
+   "tipo": "Hotel",
+   "bairro": "Santuário",
+   "endereco": "Rua 1, 151 - Bairro Santuário, Trindade - GO, 75388-563",
+   "telefone": "+55 (62) 3505-3877",
+   "whatsapp": "+55 (62) 98588-7350",
+   "site": "https://hoteloliveiras.com/",
+   "_slug": "hotel-oliveiras",
+   "_url": "hospedagem/hotel-oliveiras.html",
+   "pagina": "./hospedagem/hotel-oliveiras.html"
+  },
+  {
+   "nome": "Hotel Portal da Fé",
+   "tipo": "Hotel",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. Constantino Xavier, 156, Qd. 67, Lt. 07 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 3110-1728",
+   "whatsapp": "+55 (62) 99808-9780",
+   "email": "hotelportaldafe@gmail.com",
+   "site": "https://www.hotelportaldafe.com.br/",
+   "_slug": "hotel-portal-da-fe",
+   "_url": "hospedagem/hotel-portal-da-fe.html",
+   "pagina": "./hospedagem/hotel-portal-da-fe.html"
+  },
+  {
+   "nome": "Hotel Pousada Arcanjos",
+   "tipo": "Pousada",
+   "bairro": "Vila Pai Eterno",
+   "endereco": "Av. Raimundo de Aquino, 195 - Vila Pai Eterno, Trindade - GO",
+   "telefone": "+55 (62) 99354-3721",
+   "telefone_alternativo": "+55 (62) 3506-4579",
+   "_slug": "hotel-pousada-arcanjos",
+   "_url": "hospedagem/hotel-pousada-arcanjos.html",
+   "pagina": "./hospedagem/hotel-pousada-arcanjos.html"
+  },
+  {
+   "nome": "Hotel Pousada Casa Grande",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Pereira Lima, 320 - Setor Central, Trindade - GO",
+   "telefone": "+55 (62) 99192-8158",
+   "_slug": "hotel-pousada-casa-grande",
+   "_url": "hospedagem/hotel-pousada-casa-grande.html",
+   "pagina": "./hospedagem/hotel-pousada-casa-grande.html"
+  },
+  {
+   "nome": "Hotel Pousada Cláudia Torrano",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. Constantino Xavier, 50 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 3505-1969",
+   "_slug": "hotel-pousada-claudia-torrano",
+   "_url": "hospedagem/hotel-pousada-claudia-torrano.html",
+   "pagina": "./hospedagem/hotel-pousada-claudia-torrano.html"
+  },
+  {
+   "nome": "Hotel Pousada Descanso",
+   "tipo": "Pousada",
+   "bairro": "Setor Cristina II",
+   "endereco": "Rua Lucas Carvelo Filho, Lt. 10, nº 31 - Setor Cristina II, Trindade - GO",
+   "telefone": "+55 (62) 98531-8265",
+   "whatsapp": "+55 (62) 98531-8265",
+   "email": "cleisyfernandes@gmail.com",
+   "site": "https://www.pousadadescanso.com.br/",
+   "instagram": "https://www.instagram.com/pousadadescanso",
+   "observacao": "O site próprio apresentou indisponibilidade nesta revisão. Confirme os dados pelo contato do estabelecimento.",
+   "_slug": "hotel-pousada-descanso",
+   "_url": "hospedagem/hotel-pousada-descanso.html",
+   "pagina": "./hospedagem/hotel-pousada-descanso.html"
+  },
+  {
+   "nome": "Hotel Pousada dos Anjos",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua 2, Qd. D, Lt. 09, nº 165 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 99602-0300",
+   "_slug": "hotel-pousada-dos-anjos",
+   "_url": "hospedagem/hotel-pousada-dos-anjos.html",
+   "pagina": "./hospedagem/hotel-pousada-dos-anjos.html"
+  },
+  {
+   "nome": "Hotel Pousada Grecco Borges",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua 3, nº 230/250 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 99131-0059",
+   "whatsapp": "+55 (62) 99131-0059",
+   "email": "hotelpousadagbtrindade@gmail.com",
+   "_slug": "hotel-pousada-grecco-borges",
+   "_url": "hospedagem/hotel-pousada-grecco-borges.html",
+   "pagina": "./hospedagem/hotel-pousada-grecco-borges.html"
+  },
+  {
+   "nome": "Hotel Pousada Nossa Senhora de Lourdes",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua 4, Qd. 15, Lt. 07 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 98143-2012",
+   "_slug": "hotel-pousada-nossa-senhora-de-lourdes",
+   "_url": "hospedagem/hotel-pousada-nossa-senhora-de-lourdes.html",
+   "pagina": "./hospedagem/hotel-pousada-nossa-senhora-de-lourdes.html"
+  },
+  {
+   "nome": "Hotel Pousada Recanto do Pai",
+   "tipo": "Pousada",
+   "bairro": "Vila William",
+   "endereco": "Rua Dr. Irany Ferreira, 772 - Vila William, Trindade - GO",
+   "telefone": "+55 (62) 3110-3313",
+   "email": "recantodopai.luisalberto@hotmail.com",
+   "observacao": "O endereço do site está em revisão. Confirme os dados diretamente com a hospedagem.",
+   "_slug": "hotel-pousada-recanto-do-pai",
+   "_url": "hospedagem/hotel-pousada-recanto-do-pai.html",
+   "pagina": "./hospedagem/hotel-pousada-recanto-do-pai.html"
+  },
+  {
+   "nome": "Hotel Pousada Santo Onofre",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua 2, Qd. D, Lt. 10, nº 155 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 98607-6099",
+   "_slug": "hotel-pousada-santo-onofre",
+   "_url": "hospedagem/hotel-pousada-santo-onofre.html",
+   "pagina": "./hospedagem/hotel-pousada-santo-onofre.html"
+  },
+  {
+   "nome": "Hotel Pousada Ágape",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 121, 182 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 99958-0152",
+   "whatsapp": "+55 (62) 99958-0152",
+   "telefone_alternativo": "+55 (62) 3505-2413",
+   "site": "https://www.pousadaagape.com.br/",
+   "_slug": "hotel-pousada-agape",
+   "_url": "hospedagem/hotel-pousada-agape.html",
+   "pagina": "./hospedagem/hotel-pousada-agape.html"
+  },
+  {
+   "nome": "Hotel Recanto Goiano",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Padre Pelágio, 236, Qd. A, Lt. 21-A - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 98592-1198",
+   "whatsapp": "+55 (62) 98319-6740",
+   "email": "pousadarecantogoiano@gmail.com",
+   "site": "https://www.pousadarecantogoiano.com.br/",
+   "instagram": "https://www.instagram.com/recantogoiano.hotel",
+   "_slug": "hotel-recanto-goiano",
+   "_url": "hospedagem/hotel-recanto-goiano.html",
+   "pagina": "./hospedagem/hotel-recanto-goiano.html"
+  },
+  {
+   "nome": "Hotel Santos Reis",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua da Saudade, 140 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 99964-8545",
+   "_slug": "hotel-santos-reis",
+   "_url": "hospedagem/hotel-santos-reis.html",
+   "pagina": "./hospedagem/hotel-santos-reis.html"
+  },
+  {
+   "nome": "Hotel Santuário",
+   "tipo": "Hotel",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Dr. Irany Ferreira, 639 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 98552-9249",
+   "_slug": "hotel-santuario",
+   "_url": "hospedagem/hotel-santuario.html",
+   "pagina": "./hospedagem/hotel-santuario.html"
+  },
+  {
+   "nome": "Hotel São Paulo Trindade",
+   "tipo": "Hotel",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. Constantino Xavier, 127, Lt. 17, Qd. 68 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 99642-8720",
+   "_slug": "hotel-sao-paulo-trindade",
+   "_url": "hospedagem/hotel-sao-paulo-trindade.html",
+   "pagina": "./hospedagem/hotel-sao-paulo-trindade.html"
+  },
+  {
+   "nome": "Hotel Turismo Trindade",
+   "tipo": "Hotel",
+   "bairro": "Centro",
+   "endereco": "Rua Boa Vista, 367 - Setor Central, Trindade - GO, 75380-000",
+   "telefone": "+55 (62) 98462-9299",
+   "whatsapp": "+55 (62) 98462-9299",
+   "email": "hotelturismotrindade@gmail.com",
+   "site": "https://hotelturismotrindade.com/",
+   "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva.",
+   "_slug": "hotel-turismo-trindade",
+   "_url": "hospedagem/hotel-turismo-trindade.html",
+   "pagina": "./hospedagem/hotel-turismo-trindade.html"
+  },
+  {
+   "nome": "Hotel Via Sacra",
+   "tipo": "Hotel",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. Constantino Xavier, 387 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 3506-3662",
+   "_slug": "hotel-via-sacra",
+   "_url": "hospedagem/hotel-via-sacra.html",
+   "pagina": "./hospedagem/hotel-via-sacra.html"
+  },
+  {
+   "nome": "Pousada Ana Rosa",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 121, 20 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98118-2884",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-ana-rosa",
+   "_url": "hospedagem/pousada-ana-rosa.html",
+   "pagina": "./hospedagem/pousada-ana-rosa.html"
+  },
+  {
+   "nome": "Pousada Anacleto",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Cel. Anacleto, 288 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3110-2700",
+   "_slug": "pousada-anacleto",
+   "_url": "hospedagem/pousada-anacleto.html",
+   "pagina": "./hospedagem/pousada-anacleto.html"
+  },
+  {
+   "nome": "Pousada Boa Nova",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 104, nº 325, Qd. 60, Lt. 13/14 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 99430-6322",
+   "telefone_alternativo": "+55 (62) 3505-8312",
+   "_slug": "pousada-boa-nova",
+   "_url": "hospedagem/pousada-boa-nova.html",
+   "pagina": "./hospedagem/pousada-boa-nova.html"
+  },
+  {
+   "nome": "Pousada Campos",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 113, 200, Qd. 57 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98426-6392",
+   "_slug": "pousada-campos",
+   "_url": "hospedagem/pousada-campos.html",
+   "pagina": "./hospedagem/pousada-campos.html"
+  },
+  {
+   "nome": "Pousada Cantinho da Vovó",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 113, 94, Lt. 24 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98491-7161",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-cantinho-da-vovo",
+   "_url": "hospedagem/pousada-cantinho-da-vovo.html",
+   "pagina": "./hospedagem/pousada-cantinho-da-vovo.html"
+  },
+  {
+   "nome": "Pousada Carneiro",
+   "tipo": "Pousada",
+   "bairro": "Jardim Salvador",
+   "endereco": "Av. Bahia, 57 - Jardim Salvador, Trindade - GO",
+   "telefone": "+55 (62) 3505-8021",
+   "telefone_alternativo": "+55 (62) 3505-6552",
+   "_slug": "pousada-carneiro",
+   "_url": "hospedagem/pousada-carneiro.html",
+   "pagina": "./hospedagem/pousada-carneiro.html"
+  },
+  {
+   "nome": "Pousada Central",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Bacharel Valdir José das Neves, 171 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3506-4578",
+   "_slug": "pousada-central",
+   "_url": "hospedagem/pousada-central.html",
+   "pagina": "./hospedagem/pousada-central.html"
+  },
+  {
+   "nome": "Pousada Centro Oeste",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. E, Qd. 67, Lt. 6 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98556-6198",
+   "_slug": "pousada-centro-oeste",
+   "_url": "hospedagem/pousada-centro-oeste.html",
+   "pagina": "./hospedagem/pousada-centro-oeste.html"
+  },
+  {
+   "nome": "Pousada da Paz",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua 03, Qd. 05, Lt. 02 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 99110-4730",
+   "_slug": "pousada-da-paz",
+   "_url": "hospedagem/pousada-da-paz.html",
+   "pagina": "./hospedagem/pousada-da-paz.html"
+  },
+  {
+   "nome": "Pousada Flor dos Ipês",
+   "tipo": "Pousada",
+   "bairro": "Setor Cristina II",
+   "endereco": "Av. 9 de Dezembro, Qd. 20, Lt. 12 - Setor Cristina II, Trindade - GO",
+   "telefone": "+55 (62) 3299-2750",
+   "whatsapp": "+55 (62) 99902-7671 / +55 (62) 99933-0201",
+   "email": "fordosipes@gmail.com",
+   "site": "https://pousadaflordosipes.com.br/",
+   "_slug": "pousada-flor-dos-ipes",
+   "_url": "hospedagem/pousada-flor-dos-ipes.html",
+   "pagina": "./hospedagem/pousada-flor-dos-ipes.html"
+  },
+  {
+   "nome": "Pousada Gaivota",
+   "tipo": "Pousada",
+   "bairro": "Jardim Primavera",
+   "endereco": "Rua Oito, s/n - Jardim Primavera, Trindade - GO",
+   "telefone": "+55 (62) 98517-1312",
+   "_slug": "pousada-gaivota",
+   "_url": "hospedagem/pousada-gaivota.html",
+   "pagina": "./hospedagem/pousada-gaivota.html"
+  },
+  {
+   "nome": "Pousada Hobby Ludy",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Padre Redentorista, 127 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3505-0763",
+   "whatsapp": "+55 (62) 98102-0994",
+   "email": "milatur23@hotmail.com",
+   "site": "https://www.pousadahobbyludy.com.br/",
+   "_slug": "pousada-hobby-ludy",
+   "_url": "hospedagem/pousada-hobby-ludy.html",
+   "pagina": "./hospedagem/pousada-hobby-ludy.html"
+  },
+  {
+   "nome": "Pousada Jerusalém",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 104, 60 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 3506-1086",
+   "_slug": "pousada-jerusalem",
+   "_url": "hospedagem/pousada-jerusalem.html",
+   "pagina": "./hospedagem/pousada-jerusalem.html"
+  },
+  {
+   "nome": "Pousada Jesus de Nazaré",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 125, Qd. 61, Lt. 03, nº 86 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 99900-0611",
+   "whatsapp": "+55 (62) 99900-0611",
+   "telefone_alternativo": "+55 (62) 3505-4798",
+   "email": "pousadajesusdenazare@gmail.com",
+   "site": "https://www.pousadajesusdenazare.com.br/",
+   "instagram": "https://www.instagram.com/pousada_jesus_de_nazare_",
+   "_slug": "pousada-jesus-de-nazare",
+   "_url": "hospedagem/pousada-jesus-de-nazare.html",
+   "pagina": "./hospedagem/pousada-jesus-de-nazare.html"
+  },
+  {
+   "nome": "Pousada Marina Torrano",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "telefone": "+55 (62) 3505-6527",
+   "telefone_alternativo": "+55 (62) 98413-0032",
+   "email": "contato@pousadamarinatorrano.com.br",
+   "site": "https://www.pousadamarinatorrano.com.br/",
+   "endereco": "Rua Elisa Meireles Bittencourt, 81 - Centro, Trindade - GO",
+   "fonte_contato": "https://www.pousadamarinatorrano.com.br/",
+   "_slug": "pousada-marina-torrano",
+   "_url": "hospedagem/pousada-marina-torrano.html",
+   "pagina": "./hospedagem/pousada-marina-torrano.html"
+  },
+  {
+   "nome": "Pousada Marina Torrano II",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Padre Pelágio, 264 - Setor Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 98413-0032",
+   "whatsapp": "+55 (62) 98413-0032",
+   "telefone_alternativo": "+55 (62) 3505-6527",
+   "email": "contato@pousadamarinatorrano.com.br",
+   "site": "https://www.pousadamarinatorrano.com.br/",
+   "_slug": "pousada-marina-torrano-ii",
+   "_url": "hospedagem/pousada-marina-torrano-ii.html",
+   "pagina": "./hospedagem/pousada-marina-torrano-ii.html"
+  },
+  {
+   "nome": "Pousada Medalhão",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua Oito, 269 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 98502-5732",
+   "telefone_alternativo": "+55 (62) 3506-1231",
+   "_slug": "pousada-medalhao",
+   "_url": "hospedagem/pousada-medalhao.html",
+   "pagina": "./hospedagem/pousada-medalhao.html"
+  },
+  {
+   "nome": "Pousada Menino Jesus",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Dom Pedro II - Centro, Trindade - GO",
+   "telefone": "+55 (62) 99277-7492",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-menino-jesus",
+   "_url": "hospedagem/pousada-menino-jesus.html",
+   "pagina": "./hospedagem/pousada-menino-jesus.html"
+  },
+  {
+   "nome": "Pousada Nascimento",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Av. Constantino Xavier, 133 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98433-8752",
+   "_slug": "pousada-nascimento",
+   "_url": "hospedagem/pousada-nascimento.html",
+   "pagina": "./hospedagem/pousada-nascimento.html"
+  },
+  {
+   "nome": "Pousada Nossa Senhora da Guia",
+   "tipo": "Pousada",
+   "bairro": "Setor Cristina II",
+   "endereco": "Av. Marinho de Melo Filho - Setor Cristina II, Trindade - GO",
+   "telefone": "+55 (62) 3506-3069",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-nossa-senhora-da-guia",
+   "_url": "hospedagem/pousada-nossa-senhora-da-guia.html",
+   "pagina": "./hospedagem/pousada-nossa-senhora-da-guia.html"
+  },
+  {
+   "nome": "Pousada Padre Pelágio",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Padre Pelágio, 260, Qd. A, Lt. 23 - Vila Santo Onofre, Trindade - GO, 75380-001",
+   "observacao": "Contato telefônico em revisão. O Portal ainda não confirmou um número seguro para este cadastro.",
+   "_slug": "pousada-padre-pelagio",
+   "_url": "hospedagem/pousada-padre-pelagio.html",
+   "pagina": "./hospedagem/pousada-padre-pelagio.html"
+  },
+  {
+   "nome": "Pousada Pai Eterno",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 113, Setor Ana Rosa / Santuário, Trindade - GO",
+   "telefone": "+55 (62) 99650-1076",
+   "telefone_alternativo": "+55 (62) 3505-0606",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-pai-eterno",
+   "_url": "hospedagem/pousada-pai-eterno.html",
+   "pagina": "./hospedagem/pousada-pai-eterno.html"
+  },
+  {
+   "nome": "Pousada Palmeira Imperial",
+   "tipo": "Pousada",
+   "bairro": "Jardim Salvador",
+   "endereco": "Av. Rondônia, 634 - Jardim Salvador, Trindade - GO",
+   "telefone": "+55 (62) 3505-2905",
+   "_slug": "pousada-palmeira-imperial",
+   "_url": "hospedagem/pousada-palmeira-imperial.html",
+   "pagina": "./hospedagem/pousada-palmeira-imperial.html"
+  },
+  {
+   "nome": "Pousada Paraíso",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua 1, 44, Qd. 22, Lt. 16 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 3505-2777",
+   "whatsapp": "+55 (62) 99623-7572",
+   "email": "pousadaparaiso.trindade@gmail.com",
+   "site": "https://www.pousadaparaisotrindade.com.br/",
+   "_slug": "pousada-paraiso",
+   "_url": "hospedagem/pousada-paraiso.html",
+   "pagina": "./hospedagem/pousada-paraiso.html"
+  },
+  {
+   "nome": "Pousada Pôr do Sol",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua 5, 113/179 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 98442-9070",
+   "_slug": "pousada-por-do-sol",
+   "_url": "hospedagem/pousada-por-do-sol.html",
+   "pagina": "./hospedagem/pousada-por-do-sol.html"
+  },
+  {
+   "nome": "Pousada Recanto do Carreiro",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Bacharel Valdir José das Neves, 290 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 98582-7366",
+   "telefone_alternativo": "+55 (62) 3505-6057",
+   "_slug": "pousada-recanto-do-carreiro",
+   "_url": "hospedagem/pousada-recanto-do-carreiro.html",
+   "pagina": "./hospedagem/pousada-recanto-do-carreiro.html"
+  },
+  {
+   "nome": "Pousada Romeiros do Pai Eterno",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua da Constituição, 243 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 99982-6377",
+   "site": "https://linktr.ee/pousadaromeiros",
+   "instagram": "https://www.instagram.com/pousadaromeiros",
+   "_slug": "pousada-romeiros-do-pai-eterno",
+   "_url": "hospedagem/pousada-romeiros-do-pai-eterno.html",
+   "pagina": "./hospedagem/pousada-romeiros-do-pai-eterno.html"
+  },
+  {
+   "nome": "Pousada Santa Clara",
+   "tipo": "Pousada",
+   "bairro": "Setor Cristina II",
+   "endereco": "Rua José Teixeira - Setor Cristina II, Trindade - GO",
+   "telefone": "+55 (62) 3505-4508",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-santa-clara",
+   "_url": "hospedagem/pousada-santa-clara.html",
+   "pagina": "./hospedagem/pousada-santa-clara.html"
+  },
+  {
+   "nome": "Pousada Santa Luzia",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua da Saudade, Qd. 01, Lt. 04 - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 3505-3882",
+   "_slug": "pousada-santa-luzia",
+   "_url": "hospedagem/pousada-santa-luzia.html",
+   "pagina": "./hospedagem/pousada-santa-luzia.html"
+  },
+  {
+   "nome": "Pousada Santana",
+   "tipo": "Pousada",
+   "bairro": "Centro",
+   "endereco": "Rua Dr. Irany Ferreira, 112 - Centro, Trindade - GO",
+   "telefone": "+55 (62) 3110-1773",
+   "whatsapp": "+55 (62) 3110-1773",
+   "telefone_alternativo": "+55 (62) 98451-0254",
+   "email": "contato@pousadasantana.net",
+   "site": "https://www.pousadasantana.net/",
+   "instagram": "https://www.instagram.com/pousadasantanatrindadego",
+   "_slug": "pousada-santana",
+   "_url": "hospedagem/pousada-santana.html",
+   "pagina": "./hospedagem/pousada-santana.html"
+  },
+  {
+   "nome": "Pousada Santíssima Trindade",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 99663-6890",
+   "telefone_alternativo": "+55 (62) 3505-1197",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-santissima-trindade",
+   "_url": "hospedagem/pousada-santissima-trindade.html",
+   "pagina": "./hospedagem/pousada-santissima-trindade.html"
+  },
+  {
+   "nome": "Pousada São Geraldo Magela",
+   "tipo": "Pousada",
+   "bairro": "Vila Santo Onofre",
+   "endereco": "Rua Dr. Irany Ferreira - Vila Santo Onofre, Trindade - GO",
+   "telefone": "+55 (62) 99962-0979",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-sao-geraldo-magela",
+   "_url": "hospedagem/pousada-sao-geraldo-magela.html",
+   "pagina": "./hospedagem/pousada-sao-geraldo-magela.html"
+  },
+  {
+   "nome": "Pousada São José",
+   "tipo": "Pousada",
+   "bairro": "Vila Padre Renato",
+   "endereco": "Av. São Pedro, 210 - Vila Padre Renato, Trindade - GO",
+   "telefone": "+55 (62) 3505-3230",
+   "_slug": "pousada-sao-jose",
+   "_url": "hospedagem/pousada-sao-jose.html",
+   "pagina": "./hospedagem/pousada-sao-jose.html"
+  },
+  {
+   "nome": "Pousada São José e Maria",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua 3, 202 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 99902-0400",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-sao-jose-e-maria",
+   "_url": "hospedagem/pousada-sao-jose-e-maria.html",
+   "pagina": "./hospedagem/pousada-sao-jose-e-maria.html"
+  },
+  {
+   "nome": "Pousada São Miguel Arcanjo",
+   "tipo": "Pousada",
+   "bairro": "Santuário",
+   "endereco": "Rua Oito, 270 - Bairro Santuário, Trindade - GO",
+   "telefone": "+55 (62) 3505-6768",
+   "endereco_a_confirmar": true,
+   "observacao": "Confirme o endereço e a localização com a hospedagem antes do deslocamento.",
+   "_slug": "pousada-sao-miguel-arcanjo",
+   "_url": "hospedagem/pousada-sao-miguel-arcanjo.html",
+   "pagina": "./hospedagem/pousada-sao-miguel-arcanjo.html"
+  },
+  {
+   "nome": "Pousada Trindade da Fé",
+   "tipo": "Pousada",
+   "bairro": "Setor Ana Rosa",
+   "endereco": "Rua 113, 142 - Setor Ana Rosa, Trindade - GO",
+   "telefone": "+55 (62) 98239-1132",
+   "_slug": "pousada-trindade-da-fe",
+   "_url": "hospedagem/pousada-trindade-da-fe.html",
+   "pagina": "./hospedagem/pousada-trindade-da-fe.html"
+  },
+  {
+   "nome": "Pousada Trindade Santa",
+   "tipo": "Pousada",
+   "bairro": "Jardim Salvador",
+   "endereco": "Av. Bahia, 77 - Jardim Salvador, Trindade - GO",
+   "telefone": "+55 (62) 98222-0260",
+   "whatsapp": "+55 (62) 98222-0264",
+   "email": "pousadatrindadesanta2008@gmail.com",
+   "instagram": "https://www.instagram.com/pousadatrindadesanta2008",
+   "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva.",
+   "_slug": "pousada-trindade-santa",
+   "_url": "hospedagem/pousada-trindade-santa.html",
+   "pagina": "./hospedagem/pousada-trindade-santa.html"
+  },
+  {
+   "nome": "Pousada Três Poderes",
+   "tipo": "Pousada",
+   "bairro": "Setor Cristina",
+   "endereco": "Rua Tobias de Melo, 246 - Setor Cristina, Trindade - GO",
+   "telefone": "+55 (62) 99973-7859",
+   "_slug": "pousada-tres-poderes",
+   "_url": "hospedagem/pousada-tres-poderes.html",
+   "pagina": "./hospedagem/pousada-tres-poderes.html"
+  },
+  {
+   "nome": "Santorini Hotel",
+   "tipo": "Hotel",
+   "bairro": "Santuário",
+   "endereco": "Av. Cel. Gabriel Alves de Carvalho, 226 - Trindade - GO",
+   "telefone": "+55 (62) 99808-5588",
+   "telefone_alternativo": "+55 (62) 98518-1898",
+   "observacao": "Os contatos da base ainda precisam de confirmação atual. Confira a identidade do estabelecimento antes de fazer uma reserva.",
+   "_slug": "santorini-hotel",
+   "_url": "hospedagem/santorini-hotel.html",
+   "pagina": "./hospedagem/santorini-hotel.html"
+  },
+  {
+   "nome": "Trindade Plaza Hotel",
+   "tipo": "Hotel",
+   "bairro": "Vila João Braz",
+   "endereco": "Av. Brasília, 293 - Vila João Braz, Trindade - GO, 75388-406",
+   "telefone": "+55 (62) 3110-0801",
+   "whatsapp": "+55 (62) 3110-0801",
+   "email": "reservas@trindadeplazahotel.com.br",
+   "site": "https://trindadeplazahotel.com.br/",
+   "instagram": "https://www.instagram.com/trindadeplazahotel",
+   "fonte_contato": "https://trindadeplazahotel.com.br/",
+   "_slug": "trindade-plaza-hotel",
+   "_url": "hospedagem/trindade-plaza-hotel.html",
+   "pagina": "./hospedagem/trindade-plaza-hotel.html"
+  },
+  {
+   "nome": "Vila Barro Branco",
+   "tipo": "Pousada",
+   "bairro": "Zona Rural",
+   "endereco": "Rodovia GO-060, s/n - Zona Rural, Trindade - GO",
+   "telefone": "+55 (62) 99905-0030",
+   "whatsapp": "+55 (62) 99905-0030",
+   "email": "adm.vilabarrobranco@gmail.com",
+   "site": "https://www.vilabarrobranco.com.br/",
+   "fonte_contato": "https://www.vilabarrobranco.com.br/",
+   "_slug": "vila-barro-branco",
+   "_url": "hospedagem/vila-barro-branco.html",
+   "pagina": "./hospedagem/vila-barro-branco.html"
+  },
+  {
+   "nome": "Chalé Trindade",
+   "tipo": "Chalé",
+   "bairro": "Zona Rural",
+   "instagram": "https://www.instagram.com/chaletrindade",
+   "observacao": "Contato telefônico em revisão. O Portal ainda não confirmou um número seguro para este cadastro.",
+   "_slug": "chale-trindade",
+   "_url": "hospedagem/chale-trindade.html",
+   "pagina": "./hospedagem/chale-trindade.html"
+  }
+ ],
+ "total_registros": 72,
+ "revisado_em": "27/09/2026",
+ "nota_verificacao": "Revisão documental parcial; não confirma operação atual ou funcionamento das linhas. Consulte o estabelecimento antes de reservar."
 }

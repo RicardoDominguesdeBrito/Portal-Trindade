@@ -71,6 +71,7 @@
         if (whatsappNumber) actions.push(`<a class="action action-whatsapp" href="${waUrl(whatsappNumber, item.nome)}" target="_blank" rel="noopener noreferrer">${icons.whatsapp}WhatsApp</a>`);
         if (item.endereco) actions.push(`<a class="action action-secondary" href="${safeUrl(mapUrl)}" target="_blank" rel="noopener noreferrer">${icons.map}Localizar</a>`);
         if (item.site) actions.push(`<a class="action action-secondary" href="${safeUrl(item.site)}" target="_blank" rel="noopener noreferrer">${icons.link}Site</a>`);
+        if (item.pagina) actions.push(`<a class="action action-secondary" href="${safeUrl(item.pagina)}">Ver página</a>`);
         if (item.instagram) actions.push(`<a class="action action-secondary" href="${safeUrl(item.instagram)}" target="_blank" rel="noopener noreferrer">Instagram</a>`);
 
         return `<article class="lodging-card">
