@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Agenda Aberta de Trindade | Portal Trindade</title>
+  <meta name="description" content="Escolha uma data em Trindade, Goiás, e salve eventos no calendário ou copie a programação para compartilhar.">
+  <meta name="theme-color" content="#142f4b">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="pagina.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav><a class="brand" href="../">Portal Trindade</a><a href="../agenda.html">Agenda original ↗</a></nav>
+      <p class="label">Trindade &nbsp; / &nbsp; Goiás</p>
+      <h1>Agenda Aberta</h1>
+      <p>Escolha uma data e leve a programação no celular.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Ative o JavaScript para usar os filtros ou consulte a <a href="../agenda.html">agenda original</a>.</noscript>
+    <div class="filters" id="filtros" hidden>
+      <button id="todos" aria-pressed="true">Todos</button>
+      <button id="hoje" aria-pressed="false">Hoje</button>
+      <label>Outra data <input type="date" id="data"></label>
+    </div>
+    <div class="row">
+      <h2 id="titulo" role="status">Carregando a agenda…</h2>
+      <div id="acoes" hidden>
+        <button id="copiar">Copiar programação</button>
+        <button id="baixar">Baixar todos (.ics)</button>
+      </div>
+    </div>
+    <p id="aviso" role="status"></p>
+    <p id="feedback" role="status"></p>
+    <textarea hidden id="manual" aria-label="Programação para copiar" readonly rows="6"></textarea>
+    <div id="lista"></div>
+    <p class="note">Horários de Brasília. Eventos sem horário entram no calendário como datas inteiras. O filtro seleciona eventos e a exportação inclui o período completo de cada um. Os arquivos salvos não recebem atualizações automáticas.</p>
+  </main>
+  <footer class="wrap"><a href="../agenda.html">Conferir a programação no Portal</a><a href="https://github.com/RicardoDominguesdeBrito/Portal-Trindade/tree/main/agenda-aberta">Código no GitHub ↗</a></footer>
+</body>
+</html>
