@@ -1,0 +1,19 @@
+{
+ "name": "Portal Trindade",
+ "short_name": "Portal Trindade",
+ "description": "Guia de Trindade (GO): fé, turismo, hospedagem, gastronomia e agenda da cidade.",
+ "lang": "pt-BR",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0a2a5e",
+ "theme_color": "#0a2a5e",
+ "icons": [
+  {
+   "src": "/imagens/logo-portal-trindade.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}
