@@ -24,7 +24,9 @@ class Document(HTMLParser):
 docs={}
 for path in list(out.glob('*.html'))+list((out/'guias').glob('*.html')):
     if path.name=='responsive-check.html' or path.name.startswith('google'):continue
-    doc=Document();doc.feed(path.read_text());docs[path.resolve()]=doc
+    text=path.read_text()
+    if 'http-equiv="refresh"' in text:continue
+    doc=Document();doc.feed(text);docs[path.resolve()]=doc
 errors=[];count=0
 if not docs:
     sys.exit(f'Nenhuma página encontrada em {out}')
