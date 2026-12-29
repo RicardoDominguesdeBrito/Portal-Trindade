@@ -86,9 +86,10 @@
     ig.setAttribute('aria-label', 'Seguir o Portal Trindade no Instagram, @trindadeportal');
     ig.innerHTML = '<img src="/imagens/qr-instagram-portal-trindade.svg" width="84" height="84" alt="QR Code do Instagram do Portal Trindade">'
       + '<svg class="ig-float-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>'
-      + '<span class="ig-float-text"><strong>Siga o Portal no Instagram</strong>'
+      + '<span class="ig-float-text"><strong>Clique e vá para o Instagram →</strong>'
+      + '<span class="ig-float-cta">Toque e vá para o Instagram →</span>'
       + '<small class="ig-float-at">@trindadeportal</small>'
-      + '<small>Aponte a câmera ou clique aqui</small></span>';
+      + '<small>ou aponte a câmera para o QR Code</small></span>';
     ig.addEventListener('click', () => { if (window.gtag) gtag('event', 'clique_instagram', { link_url: ig.href }); });
     document.body.appendChild(ig);
   }
