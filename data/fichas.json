@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-10-19",
+ "atualizado_em": "2026-12-31",
  "fichas": [
   {
    "nome": "100spin",
@@ -1646,6 +1646,606 @@
    "nota": "Fotografia e informações do acervo editorial. Confirme funcionamento, produtos e contatos diretamente com o estabelecimento.",
    "imagem": "imagens/fichas/portal-trindade-wa-espetinhos-1080x1920.png",
    "id": "wa-espetinhos"
+  },
+  {
+   "id": "lune-studio",
+   "nome": "Luné Studio",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Studio de nail design em Trindade: alongamento Molde F1, blindagem, manutenção, manicure e pedicure.",
+   "instagram": "https://www.instagram.com/lune_studiolk/",
+   "fontes": [
+    "https://www.instagram.com/lune_studiolk/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "pousada-romeiros-pai-eterno",
+   "nome": "Pousada Romeiros do Pai Eterno",
+   "categoria": "Hospedagem",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pousada a 300 m da Basílica do Pai Eterno, com quartos com banheiro, TV e ar-condicionado.",
+   "instagram": "https://www.instagram.com/pousadaromeiros/",
+   "fontes": [
+    "https://www.instagram.com/pousadaromeiros/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "hotel-portal-da-fe",
+   "nome": "Hotel Portal da Fé",
+   "categoria": "Hospedagem",
+   "grupo": "Comércios e serviços",
+   "descricao": "Hotel próximo à Basílica do Divino Pai Eterno, com reservas para excursões.",
+   "instagram": "https://www.instagram.com/hotelportaldafetrindadegoias/",
+   "fontes": [
+    "https://www.instagram.com/hotelportaldafetrindadegoias/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "pousada-carneiro",
+   "nome": "Pousada Carneiro",
+   "categoria": "Hospedagem",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pousada voltada ao acolhimento de romeiros do Pai Eterno.",
+   "instagram": "https://www.instagram.com/pousadacarneiro/",
+   "fontes": [
+    "https://www.instagram.com/pousadacarneiro/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "labareda-burguer",
+   "nome": "Labareda Burguer",
+   "categoria": "Lanches",
+   "grupo": "Comércios e serviços",
+   "descricao": "Hambúrgueres gourmet e X-Salada Raiz, com cardápio delivery.",
+   "instagram": "https://www.instagram.com/labaredaburguer_/",
+   "fontes": [
+    "https://www.instagram.com/labaredaburguer_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "radar-fight",
+   "nome": "Radar Fight",
+   "categoria": "Fitness",
+   "grupo": "Comércios e serviços",
+   "descricao": "Academia e aulas de educação física em Trindade, com o profissional Johnathan Leandro.",
+   "instagram": "https://www.instagram.com/radar.fight/",
+   "fontes": [
+    "https://www.instagram.com/radar.fight/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "carinho-de-vo",
+   "nome": "Carinho de Vó",
+   "categoria": "Doces",
+   "grupo": "Comércios e serviços",
+   "descricao": "Biscoitos e bolachas personalizadas feitos sob encomenda, atendendo Trindade e Goiânia.",
+   "instagram": "https://www.instagram.com/carinho.de.vo_/",
+   "fontes": [
+    "https://www.instagram.com/carinho.de.vo_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "fatima-fraga-atelie",
+   "nome": "Fátima Fraga Ateliê",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Presentes personalizados: canecas, garrafas e azulejos com histórias e fotos.",
+   "instagram": "https://www.instagram.com/fatimafraga_atelie/",
+   "fontes": [
+    "https://www.instagram.com/fatimafraga_atelie/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "we-borrachas",
+   "nome": "WE Borrachas",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Fabricação própria de peças automotivas de borracha a partir de pneus.",
+   "instagram": "https://www.instagram.com/weborrachas/",
+   "fontes": [
+    "https://www.instagram.com/weborrachas/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "emporio-enozes",
+   "nome": "Empório Enozes",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Produtos naturais: chás, temperos, farinhas, sementes e suplementos, com entregas na região.",
+   "instagram": "https://www.instagram.com/emporioenozes/",
+   "fontes": [
+    "https://www.instagram.com/emporioenozes/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "escola-cantinho-do-saber",
+   "nome": "Escola Cantinho do Saber",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Escola cristã, do infantil ao Fundamental II, parcial e integral, com programa bilíngue, ballet e karatê.",
+   "instagram": "https://www.instagram.com/ecstrindade/",
+   "fontes": [
+    "https://www.instagram.com/ecstrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "karine-lopes-pilates",
+   "nome": "Studio de Pilates Karine Lopes",
+   "categoria": "Fitness",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pilates, fisioterapia, acupuntura e auriculoterapia em Trindade.",
+   "instagram": "https://www.instagram.com/karinelopes.pilates/",
+   "fontes": [
+    "https://www.instagram.com/karinelopes.pilates/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "gardenias-closett",
+   "nome": "Gardenia's Closett",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Loja física de moda feminina, com catálogo e entregas.",
+   "instagram": "https://www.instagram.com/gardenias_closett/",
+   "fontes": [
+    "https://www.instagram.com/gardenias_closett/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "lotus-studio-pilates",
+   "nome": "Lótus Studio de Pilates",
+   "categoria": "Fitness",
+   "grupo": "Comércios e serviços",
+   "descricao": "Studio de pilates com fisioterapeuta e instrutora de pilates.",
+   "instagram": "https://www.instagram.com/lotus_pilates/",
+   "fontes": [
+    "https://www.instagram.com/lotus_pilates/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "bruna-santtos-terapia",
+   "nome": "Bruna Santtos Terapia e Bem-Estar",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Terapia manual, Head SPA e pós-cirúrgico de cirurgias plásticas.",
+   "instagram": "https://www.instagram.com/brunasantos_terapia/",
+   "fontes": [
+    "https://www.instagram.com/brunasantos_terapia/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "epg-trindade",
+   "nome": "EPG Trindade",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Escola com educação infantil e ensino fundamental do 1º ao 9º ano.",
+   "instagram": "https://www.instagram.com/epgtrindade/",
+   "fontes": [
+    "https://www.instagram.com/epgtrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "goiabao-supermercado-maysa",
+   "nome": "Goiabão Supermercado Maysa",
+   "categoria": "Mercados",
+   "grupo": "Comércios e serviços",
+   "descricao": "Supermercado no Setor Maysa 2, com ofertas pelo WhatsApp.",
+   "instagram": "https://www.instagram.com/goiabaosupermercadomaysa/",
+   "fontes": [
+    "https://www.instagram.com/goiabaosupermercadomaysa/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "barbearia-barcelona",
+   "nome": "Barbearia Barcelona",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Barbearia no Residencial Rosa Morena.",
+   "instagram": "https://www.instagram.com/barbeariabarcelonatrindade/",
+   "fontes": [
+    "https://www.instagram.com/barbeariabarcelonatrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "ilcivane-sousa-nails",
+   "nome": "Ilcivane Sousa Nail Designer",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Alongamento de unhas em acrílico e cursos VIP presenciais em Trindade.",
+   "instagram": "https://www.instagram.com/ilcivanesousanails/",
+   "fontes": [
+    "https://www.instagram.com/ilcivanesousanails/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "ferragista-ribeiro",
+   "nome": "Ferragista Ribeiro",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Materiais para casa e obra, com pedido pelo link do perfil.",
+   "instagram": "https://www.instagram.com/ferragistaribeiro/",
+   "fontes": [
+    "https://www.instagram.com/ferragistaribeiro/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "maisa-moveis",
+   "nome": "Maísa Móveis",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Loja de móveis com crediário próprio e frete e montagem grátis em Trindade e região.",
+   "instagram": "https://www.instagram.com/maisamoveis_/",
+   "fontes": [
+    "https://www.instagram.com/maisamoveis_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "casa-premium",
+   "nome": "Casa Premium",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Móveis e ambientes para a casa, com atendimento de especialistas.",
+   "instagram": "https://www.instagram.com/casa_premium_trindade/",
+   "fontes": [
+    "https://www.instagram.com/casa_premium_trindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "peloine-inglea-studio",
+   "nome": "Peloíne Ínglea Studio",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Salão de beleza no Jardim Imperial 2: mechas, terapia capilar, unhas e cílios.",
+   "instagram": "https://www.instagram.com/peloineingleastudio/",
+   "fontes": [
+    "https://www.instagram.com/peloineingleastudio/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "studio-rrezende",
+   "nome": "Studio Rrezende",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Terapia capilar e atendimento personalizado, com agendamento pelo link do perfil.",
+   "instagram": "https://www.instagram.com/rrezende.studiobeleza/",
+   "fontes": [
+    "https://www.instagram.com/rrezende.studiobeleza/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "fast-escova-trindade",
+   "nome": "Fast Escova Trindade",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Cabelo, unhas, maquiagem e sobrancelhas, sem hora marcada.",
+   "instagram": "https://www.instagram.com/fastescova.trindadego/",
+   "fontes": [
+    "https://www.instagram.com/fastescova.trindadego/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "pousada-jesus-de-nazare",
+   "nome": "Pousada Jesus de Nazaré",
+   "categoria": "Hospedagem",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pousada familiar desde 2012, com café artesanal sem glúten e reserva direta.",
+   "instagram": "https://www.instagram.com/pousadajesusdenazare/",
+   "fontes": [
+    "https://www.instagram.com/pousadajesusdenazare/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "loja-avenida-trindade",
+   "nome": "Loja Avenida Trindade",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Loja na Avenida Manoel Monteiro, na Vila Pai Eterno.",
+   "instagram": "https://www.instagram.com/lojaavenidatrindade/",
+   "fontes": [
+    "https://www.instagram.com/lojaavenidatrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "drogaria-lux-farma",
+   "nome": "Drogaria Lux Farma",
+   "categoria": "Drogarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Farmácia com entrega grátis e assistência farmacêutica, segundo o perfil oficial.",
+   "instagram": "https://www.instagram.com/luxfarmatrindade/",
+   "fontes": [
+    "https://www.instagram.com/luxfarmatrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "gou-odonto-trindade",
+   "nome": "GOU Odonto Trindade",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Odontologia: ortodontia, facetas, implantes e clareamento.",
+   "instagram": "https://www.instagram.com/gouodonto_trindade/",
+   "fontes": [
+    "https://www.instagram.com/gouodonto_trindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "escola-vita",
+   "nome": "Escola Vita",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Educação infantil ao 7º ano, turnos matutino, vespertino e integral, com princípios cristãos.",
+   "instagram": "https://www.instagram.com/escolavitatrindade/",
+   "fontes": [
+    "https://www.instagram.com/escolavitatrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "pezao-calcados",
+   "nome": "Pezão Calçados e Esportes",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Calçados e artigos esportivos no Jardim Marista.",
+   "instagram": "https://www.instagram.com/pezaocalcadoseesportes/",
+   "fontes": [
+    "https://www.instagram.com/pezaocalcadoseesportes/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "armazem-bar",
+   "nome": "Armazém Bar",
+   "categoria": "Restaurantes",
+   "grupo": "Comércios e serviços",
+   "descricao": "Bar com funcionamento noturno todos os dias.",
+   "instagram": "https://www.instagram.com/armazembartrindade/",
+   "fontes": [
+    "https://www.instagram.com/armazembartrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "ipanema-moveis-planejados",
+   "nome": "Ipanema Móveis Planejados",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Marcenaria de móveis planejados no Setor Maysa, com orçamentos pelo WhatsApp.",
+   "instagram": "https://www.instagram.com/ipanemamoveisplanejados/",
+   "fontes": [
+    "https://www.instagram.com/ipanemamoveisplanejados/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "saborosa-lanchonete",
+   "nome": "Saborosa Lanchonete",
+   "categoria": "Lanches",
+   "grupo": "Comércios e serviços",
+   "descricao": "Salgados desde 1979, com entregas por aplicativo.",
+   "instagram": "https://www.instagram.com/saborosalanchonete/",
+   "fontes": [
+    "https://www.instagram.com/saborosalanchonete/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "memorale-presentes",
+   "nome": "Memorale Presentes",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Cestas de café da manhã e presentes para diversas ocasiões.",
+   "instagram": "https://www.instagram.com/memoralepresentes/",
+   "fontes": [
+    "https://www.instagram.com/memoralepresentes/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "bom-sabor-panificadora",
+   "nome": "Bom Sabor Panificadora",
+   "categoria": "Padarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Padaria e confeitaria no Jardim Marista.",
+   "instagram": "https://www.instagram.com/bomsaborpanificadora_/",
+   "fontes": [
+    "https://www.instagram.com/bomsaborpanificadora_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "thay-souza-buques",
+   "nome": "Thay Souza Buquês",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Floricultura: buquês de chocolate e presentes afetivos, com encomenda pelo WhatsApp.",
+   "instagram": "https://www.instagram.com/thaysouza_buques/",
+   "fontes": [
+    "https://www.instagram.com/thaysouza_buques/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "studio-du-pilates",
+   "nome": "Studio D&U Pilates",
+   "categoria": "Fitness",
+   "grupo": "Comércios e serviços",
+   "descricao": "Studio de pilates da fisioterapeuta Uly Ketlyn.",
+   "instagram": "https://www.instagram.com/ulystudiopilatesdu/",
+   "fontes": [
+    "https://www.instagram.com/ulystudiopilatesdu/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "drogaria-popular-marista",
+   "nome": "Drogaria Popular Marista",
+   "categoria": "Drogarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Drogaria com Programa Farmácia Popular e entregas.",
+   "instagram": "https://www.instagram.com/drogaria.popular.marista/",
+   "fontes": [
+    "https://www.instagram.com/drogaria.popular.marista/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "confeitaria-marilia-carvalho",
+   "nome": "Confeitaria Marilia Carvalho",
+   "categoria": "Doces",
+   "grupo": "Comércios e serviços",
+   "descricao": "Sobremesas artesanais com delivery e retirada.",
+   "instagram": "https://www.instagram.com/mariliacarfe/",
+   "fontes": [
+    "https://www.instagram.com/mariliacarfe/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "apetitosa-pizzaria",
+   "nome": "Apetitosa Pizzaria",
+   "categoria": "Pizzarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pizzaria com delivery e atendimento presencial.",
+   "instagram": "https://www.instagram.com/apetitosa_pizzaria_delivery/",
+   "fontes": [
+    "https://www.instagram.com/apetitosa_pizzaria_delivery/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "bira-restaurante",
+   "nome": "Bira Restaurante e Marmitex",
+   "categoria": "Restaurantes",
+   "grupo": "Comércios e serviços",
+   "descricao": "Restaurante e marmitex de culinária brasileira caseira.",
+   "instagram": "https://www.instagram.com/biramarmitex/",
+   "fontes": [
+    "https://www.instagram.com/biramarmitex/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "andresa-boutique",
+   "nome": "Andresa Boutique",
+   "categoria": "Compras",
+   "grupo": "Comércios e serviços",
+   "descricao": "Moda feminina com entrega e retirada, pedidos pelo WhatsApp.",
+   "instagram": "https://www.instagram.com/andresa.boutique_/",
+   "fontes": [
+    "https://www.instagram.com/andresa.boutique_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "alpini-doces",
+   "nome": "Alpini Doces e Salgados",
+   "categoria": "Doces",
+   "grupo": "Comércios e serviços",
+   "descricao": "Cookies, brownies, sobremesas e salgados artesanais, com delivery em Trindade e região.",
+   "instagram": "https://www.instagram.com/alpini.go/",
+   "fontes": [
+    "https://www.instagram.com/alpini.go/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "pizzaria-imperio",
+   "nome": "Pizzaria Império",
+   "categoria": "Pizzarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pizzaria e lanchonete em frente à Praça da Igreja Matriz.",
+   "instagram": "https://www.instagram.com/pizzaria_imperio_trindade/",
+   "fontes": [
+    "https://www.instagram.com/pizzaria_imperio_trindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "balao-magico-decoracoes",
+   "nome": "Balão Mágico Decorações",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Locação de kits pegue e monte e de artigos para decoração de festa.",
+   "instagram": "https://www.instagram.com/balaomagico_decoracoestrindade/",
+   "fontes": [
+    "https://www.instagram.com/balaomagico_decoracoestrindade/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "ruth-kelly-beauty",
+   "nome": "Ruth Kelly Beauty",
+   "categoria": "Serviços",
+   "grupo": "Comércios e serviços",
+   "descricao": "Estética facial: extensão de cílios, limpeza de pele e design de sobrancelhas.",
+   "instagram": "https://www.instagram.com/ruth_kellybeauty/",
+   "fontes": [
+    "https://www.instagram.com/ruth_kellybeauty/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "hunter-pizzaria",
+   "nome": "Hunter Pizzaria Delivery",
+   "categoria": "Pizzarias",
+   "grupo": "Comércios e serviços",
+   "descricao": "Pizza de massa de longa fermentação, somente delivery.",
+   "instagram": "https://www.instagram.com/hunter.pizzariadelivery/",
+   "fontes": [
+    "https://www.instagram.com/hunter.pizzariadelivery/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "lima-limao",
+   "nome": "Lima Limão Sorveteria e Açaiteria",
+   "categoria": "Sorvetes e Açaí",
+   "grupo": "Comércios e serviços",
+   "descricao": "Sorvete artesanal e açaí no Maysa 1.",
+   "instagram": "https://www.instagram.com/limalimaosorveteria_/",
+   "fontes": [
+    "https://www.instagram.com/limalimaosorveteria_/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
+  },
+  {
+   "id": "geo-delicias-gourmet",
+   "nome": "Geo Delícias Gourmet",
+   "categoria": "Doces",
+   "grupo": "Comércios e serviços",
+   "descricao": "Bolos, docinhos e quitandas por encomenda.",
+   "instagram": "https://www.instagram.com/geodeliciasgourmet/",
+   "fontes": [
+    "https://www.instagram.com/geodeliciasgourmet/"
+   ],
+   "nota": "Fonte: perfil oficial da empresa, conferido em 31/12/2026."
   }
  ]
 }
