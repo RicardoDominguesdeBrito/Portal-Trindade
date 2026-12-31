@@ -597,9 +597,10 @@
     "https://www.instagram.com/p/DeMLwG-HJh_/"
    ],
    "descricao": "",
-   "nota": "Fotografia e informações do acervo editorial. Confirme funcionamento, produtos e contatos diretamente com o estabelecimento.",
+   "nota": "Estabelecimento fechado, informado em 31/12/2026. Ficha mantida apenas como histórico, fora das listas públicas.",
    "imagem": "imagens/fichas/portal-trindade-iba-acai-1080x1920.png",
-   "id": "iba-acai-trindade"
+   "id": "iba-acai-trindade",
+   "status": "fechado"
   },
   {
    "nome": "Igreja Matriz",
