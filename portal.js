@@ -76,19 +76,18 @@
     catch (e) { if (e.name !== 'AbortError') { status.textContent='Copie o endereço na barra do navegador para compartilhar.'; } }
   });
 
-  /* Convite flutuante para seguir o Portal no Instagram */
-  if (!document.querySelector('.ig-float')) {
-    const ig = document.createElement('a');
-    ig.className = 'ig-float';
-    ig.href = 'https://www.instagram.com/trindadeportal/';
-    ig.target = '_blank';
-    ig.rel = 'noopener noreferrer';
-    ig.setAttribute('aria-label', 'Seguir o Portal Trindade no Instagram, @trindadeportal');
-    ig.innerHTML = '<svg class="ig-float-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>'
-      + '<span class="ig-float-text"><strong>Clique e vá para o Instagram →</strong>'
-      + '<span class="ig-float-cta">Toque e vá para o Instagram →</span>'
-      + '<small class="ig-float-at">@trindadeportal</small></span>';
-    ig.addEventListener('click', () => { if (window.gtag) gtag('event', 'clique_instagram', { link_url: ig.href }); });
-    document.body.appendChild(ig);
-  }
+  // Cliques de saída por parceiro (GA4) — wa.me, Maps, Instagram, telefone
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]'); if (!a || typeof gtag !== 'function') return;
+    const href = a.href || '';
+    let tipo = null;
+    if (/wa\.me|api\.whatsapp\.com/.test(href)) tipo = 'clique_whatsapp_parceiro';
+    else if (/google\.[^/]+\/maps|maps\.google|goo\.gl\/maps|maps\.app\.goo\.gl/.test(href)) tipo = 'clique_rota_maps';
+    else if (/instagram\.com/.test(href) && !/instagram\.com\/trindadeportal\/?($|\?)/.test(href)) tipo = 'clique_instagram_parceiro';
+    else if (href.startsWith('tel:')) tipo = 'clique_telefone';
+    if (!tipo) return;
+    const card = a.closest('[data-ficha], article, .ficha, li');
+    const parceiro = (card && (card.id || (card.querySelector('h2,h3')||{}).textContent)) || document.title;
+    gtag('event', tipo, { parceiro: String(parceiro).trim().slice(0,100), pagina: location.pathname, link_url: href.slice(0,200) });
+  });
 })();
