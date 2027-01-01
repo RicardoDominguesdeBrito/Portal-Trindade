@@ -38,7 +38,7 @@ for path,doc in docs.items():
     for raw in doc.refs:
         u=urlsplit(raw)
         number=u.path.lstrip('+') if u.scheme=='tel' else u.path.strip('/') if u.netloc=='wa.me' else None
-        if number is not None and not re.fullmatch(r'55[1-9]\d(?:[2-5]\d{7}|9\d{8})',number):
+        if number is not None and not (u.scheme=='tel' and number in {'192','193'}) and not re.fullmatch(r'55[1-9]\d(?:[2-5]\d{7}|9\d{8})',number):
             errors.append(f'{path.name}: número de contato em formato inválido {raw}')
         if u.scheme or u.netloc:continue
         count+=1
